@@ -2,7 +2,7 @@
 [Resource](https://www.thegeekstuff.com/2014/01/sql-vs-nosql-db/?utm_source=tuicool)
 [Resource](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 
-#SQL Databases
+# SQL Databases
 * primarily called relational databases
 * table based databases
 * have predefined schemas that dictate the shape the data must be in in order to access the database
@@ -13,7 +13,7 @@
 * Good fit when you need to make a lot of complex queries
 * Not a good fit for hierarchical data storage
 
-#NoSQL Databases
+# NoSQL Databases
 * non-relational or distributed databases
 * collections of information that can be stored in a variety of different ways (key-value pair, documents, graph databases or wide-column stores) 
 * data tends to be unstructured with dynamic schema
