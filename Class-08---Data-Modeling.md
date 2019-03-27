@@ -1,5 +1,7 @@
 [Resource](https://www.youtube.com/watch?v=ZS_kXvOeQ5Y) - Awesome video comparing sql vs nosql databases
+
 [Resource](https://www.thegeekstuff.com/2014/01/sql-vs-nosql-db/?utm_source=tuicool)
+
 [Resource](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 
 # SQL Databases
