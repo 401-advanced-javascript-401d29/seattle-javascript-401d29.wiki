@@ -28,8 +28,10 @@ When the user agent wants to send authentication credentials to the server, it m
 
 Resource - [Securing Passwords](http://dustwell.com/how-to-handle-passwords-bcrypt.html)
 
-## Hackers love when you store username/passwords in plaintext
-## Salt is random data that is used as additional data and is appended to hashed passwords to add further security
+## Hackers love when you... 
+Store username/passwords in plaintext
+## Salt 
+Random data that is used as additional data and is appended to hashed passwords to add further security
 
 [Introduction to JSON Web Tokens (JWT)](https://jwt.io/introduction/)
 
